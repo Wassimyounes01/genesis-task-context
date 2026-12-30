@@ -2,15 +2,27 @@
 
 # Task Context
 
-The relevant lines, with evidence you can inspect.
+Give an AI reviewer **only the source lines it needs**, with the original file name and line numbers intact. You can check a quote against the file and see what was left out.
 
 **CommonJS · Built-in modules only · Node.js 22.23.2 / 24.14.0 · MIT**
+
+## Can a reviewer trace the quote back to the file?
+
+The [sample file](examples/source.cjs) contains two functions. Select line 2 and the prompt includes `2 | function second() { return 2; }`. The first function stays out, and the line number still matches the original.
+
+- **Investigate one function** — Choose a known line range or a phrase near the code you care about. Keep a narrow question from dragging a whole file into the chat.
+- **Spot incomplete evidence** — Check the reported gaps when a requested phrase is missing or an excerpt exceeds the budget. Fix the selection before asking for a verdict.
+
+> [!TIP]
+> Run `node examples/demo.cjs` and compare `numberedText` with line 2 of the sample. Check the `gaps` list before using the result.
+
+You choose the files and ranges. Review the excerpt for private information and include any surrounding code that changes its meaning.
 
 ## Use it when
 
 Bounded source reviews, isolated workers and precise code investigation.
 
-The API takes an explicit, bounded contract and returns inspectable results. It runs locally as part of your application. No provider account, daemon, or dependency installation is required.
+The library runs locally with the Node.js versions listed above. No model account or background service is required.
 
 ## Start locally
 
