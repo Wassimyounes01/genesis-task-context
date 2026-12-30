@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Moved to `genesis-suite`.** Keep your current installation. For updates and new issues, use the maintained project. This repository preserves the previous version and its history.
+>
+> **[Open genesis-suite](../../../../genesis-suite/tree/codex/initial-release/modules/genesis-task-context)** · [Download this component only](../../../../genesis-suite/releases/download/standalone-2026.12/genesis-task-context.zip)
+
 ![Product flow](docs/cover.svg)
 
 # Task Context
